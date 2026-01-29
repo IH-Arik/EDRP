@@ -2,6 +2,10 @@
 Basic usage example for EDRP-DiaBD package.
 """
 
+import utils.clients
+import utils.http_session
+import utils.transport
+import utils.session
 import numpy as np
 import pandas as pd
 from src.models import create_1d_cnn_model
